@@ -1,0 +1,19 @@
+# Ignorar bases de datos y archivos grandes
+*.xlsx
+*.xls
+*.csv
+*.json
+*.log
+
+# Permitir archivos de configuración y temas específicos
+!uss_powerbi_theme.json
+!package.json
+
+# Entorno de Node.js
+node_modules/
+.env
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
+desktop.ini

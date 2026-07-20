@@ -1,0 +1,106 @@
+{
+    "name": "Tema USS VcM",
+    "dataColors": [
+        "#1b365d",
+        "#8e44ad",
+        "#f39c12",
+        "#e84393",
+        "#2980b9",
+        "#16a085",
+        "#2c3e50",
+        "#95a5a6"
+    ],
+    "background": "#F1F5F9",
+    "foreground": "#1e293b",
+    "tableAccent": "#1b365d",
+    "visualStyles": {
+        "*": {
+            "*": {
+                "outspacePane": [
+                    {
+                        "backgroundColor": { "solid": { "color": "#F1F5F9" } }
+                    }
+                ],
+                "background": [
+                    {
+                        "show": true,
+                        "color": { "solid": { "color": "#FFFFFF" } },
+                        "transparency": 0
+                    }
+                ],
+                "border": [
+                    {
+                        "show": true,
+                        "color": { "solid": { "color": "#cbd5e1" } },
+                        "radius": 8
+                    }
+                ],
+                "dropShadow": [
+                    {
+                        "show": true,
+                        "color": { "solid": { "color": "#000000" } },
+                        "position": "Outer",
+                        "preset": "Bottom",
+                        "shadowBlur": 10,
+                        "transparency": 95
+                    }
+                ],
+                "visualHeader": [
+                    {
+                        "show": false
+                    }
+                ]
+            }
+        },
+        "page": {
+            "*": {
+                "background": [
+                    {
+                        "color": { "solid": { "color": "#F1F5F9" } },
+                        "transparency": 0
+                    }
+                ],
+                "outspace": [
+                    {
+                        "color": { "solid": { "color": "#F1F5F9" } },
+                        "transparency": 0
+                    }
+                ]
+            }
+        },
+        "barChart": {
+            "*": {
+                "categoryAxis": [
+                    {
+                        "showAxisTitle": false,
+                        "labelColor": { "solid": { "color": "#475569" } },
+                        "fontFamily": "Segoe UI",
+                        "fontSize": 11
+                    }
+                ],
+                "valueAxis": [
+                    {
+                        "showAxisTitle": false,
+                        "labelColor": { "solid": { "color": "#475569" } },
+                        "fontFamily": "Segoe UI"
+                    }
+                ],
+                "legend": [
+                    {
+                        "showTitle": false,
+                        "labelColor": { "solid": { "color": "#475569" } },
+                        "fontFamily": "Segoe UI"
+                    }
+                ],
+                "labels": [
+                    {
+                        "show": true,
+                        "color": { "solid": { "color": "#1e293b" } },
+                        "fontFamily": "Segoe UI",
+                        "fontSize": 10
+                    }
+                ]
+            }
+        }
+    }
+}
